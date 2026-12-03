@@ -227,19 +227,19 @@
             gap: 10px;
         }
         .post-related-links a {
-            display: flex;
-            align-items: center;
-            gap: 8px;
+            display: inline-block;
+            width: fit-content;
             color: #1a1a1a;
             text-decoration: none;
             font-size: 15px;
             font-weight: 500;
+            padding-bottom: 2px;
+            border-bottom: 1px solid transparent;
+            transition: color 0.15s, border-color 0.15s;
         }
-        .post-related-links a:hover { color: #4a8a7a; }
-        .post-related-links a::before {
-            content: "→";
+        .post-related-links a:hover {
             color: #4a8a7a;
-            font-weight: bold;
+            border-bottom-color: #4a8a7a;
         }
 
         @media (max-width: 720px) {
@@ -307,6 +307,22 @@
             <p class="news-subtitle">Tips, guides, and local updates from Render Exteriors.</p>
 
             <div class="news-grid">
+                <!-- NEW-CARD-ANCHOR: render-blog publish.sh inserts the newest card directly below this line -->
+                <!-- Post: When Should You Clean Your Gutters in Richmond? — December 3, 2026 -->
+                <div class="news-card" onclick="openPost('post-gutters-winter')">
+                    <span class="news-tag">Gutters</span>
+                    <h2>When Should You Clean Your Gutters in Richmond? (And Why Winter Is the Move)</h2>
+                    <p>The best time to clean your gutters in Richmond is late autumn — after the last leaves drop and before the heaviest rain sets in. Clogged gutters don't cause ice dams here; they cause overflow, fascia rot, and water pooling against a flat Richmond foundation.</p>
+                    <div class="news-meta">
+                        <span>December 3, 2026</span>
+                        <span class="news-meta-dot"></span>
+                        <span>3 min read</span>
+                    </div>
+                    <a class="news-read-more" onclick="event.stopPropagation(); openPost('post-gutters-winter')">
+                        Read more
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                </div>
 
                 <!-- Post 1: Most recent — June 20 -->
                 <div class="news-card" onclick="openPost('post-water')">
@@ -377,6 +393,43 @@
     </section>
 
     <!-- ── POST MODALS ── -->
+    <!-- NEW-MODAL-ANCHOR: render-blog publish.sh inserts the newest modal directly below this line -->
+    <!-- Gutters Winter Post -->
+    <div class="post-overlay" id="post-gutters-winter" onclick="closePost(event, 'post-gutters-winter')">
+        <div class="post-modal">
+            <button class="post-close" onclick="closePostById('post-gutters-winter')">&times;</button>
+            <span class="post-tag">Gutters</span>
+            <h1>When Should You Clean Your Gutters in Richmond? (And Why Winter Is the Move)</h1>
+            <div class="post-meta">December 3, 2026 &nbsp;&middot;&nbsp; 3 min read</div>
+            <div class="post-body">
+                <p>The best time to clean your gutters in Richmond is late autumn — once the last leaves have dropped, usually by late November, and before the wettest stretch of the year settles in. Richmond sits at sea level and receives roughly 1,100mm of rain a year, and most of it falls between October and February. A gutter that can't move that water is a problem you'll notice in January, when it's hardest to fix.</p>
+                <h2>Why Richmond Gutters Clog Faster Than Most</h2>
+                <p>Two things work against you here. The tree canopy over many Richmond neighbourhoods drops a heavy load of leaves and conifer needles through October and November. And the ground is flat — the city is built on the Fraser delta, so there's very little natural slope to carry overflow away from the house.</p>
+                <p>When leaves pack into a gutter or a downspout elbow, water stops moving. During a normal Richmond rainfall that gutter fills and spills over the front edge instead of draining to the downspout.</p>
+                <h2>What Overflow Actually Damages</h2>
+                <p>This is the part most homeowners don't see until it's expensive.</p>
+                <p><strong>The fascia and soffit</strong> — water spilling behind the gutter runs down the fascia board the gutter is bolted to. Kept wet through a Richmond winter, that board softens and rots, and the gutter's own fasteners lose their grip.</p>
+                <p><strong>The foundation</strong> — overflow drops straight down and pools against the base of the house. On a flat lot with a high water table, that water has nowhere to go. It saturates the soil against the foundation and finds its way toward crawlspaces and basements.</p>
+                <p><strong>The siding</strong> — sheeting water down one section of wall leaves streaks and feeds the same algae and moss that grow everywhere else in this climate.</p>
+                <h2>Do Gutters Cause "Ice Dams" in Richmond?</h2>
+                <p>Not really — and anyone telling you they do is borrowing a problem from a colder climate. Richmond's winters are mild and maritime, with only brief cold snaps and very little lasting snow. The genuine risk is simpler: a clogged gutter holds standing water, and if a short freeze hits, that trapped water and ice add weight that can pull a gutter loose from already-wet fascia. Clear gutters drain, so there's nothing to freeze.</p>
+                <h2>How Often, and Who Should Do It</h2>
+                <p>For most Richmond homes, once a year in late autumn is the baseline. If your roof sits under heavy tree cover — especially conifers that shed needles year-round — twice a year, spring and late fall, keeps up with it.</p>
+                <p>Single-storey homes with safe ladder access are a reasonable DIY job. Two-storey homes, steep roofs, and anything over a walkout or awkward footing are where people get hurt every winter. That's the work worth handing off.</p>
+                <h2>Booking Before the Rain</h2>
+                <p>The window that matters is now through the end of the year: leaves are down, the heaviest rain is still ahead, and clearing the gutters before it arrives is far cheaper than drying out a crawlspace after it. <a href="services/gutter-cleaning.html">Gutter cleaning in Richmond</a> is priced by the size and height of the home — the simplest way to get a number is a free estimate.</p>
+            </div>
+            <div class="post-cta">Get a free estimate at <a href="contact.html">renderexteriors.ca/contact</a> or call us at <a href="tel:7785128078">(778) 512-8078</a>.</div>
+            <div class="post-related">
+                <h3>Continue Reading</h3>
+                <div class="post-related-links">
+                    <a href="#" onclick="event.preventDefault(); closePostById('post-gutters-winter'); openPost('post-moss')">Why Roof Moss Keeps Coming Back (And What Actually Stops It)</a>
+                    <a href="services/gutter-cleaning.html">Gutter Cleaning — Protect Your Roofline Year-Round</a>
+                    <a href="services/roof-washing.html">Roof Washing &amp; Moss Removal — services we offer</a>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- Moss Post -->
     <div class="post-overlay" id="post-moss" onclick="closePost(event, 'post-moss')">
