@@ -308,6 +308,21 @@
 
             <div class="news-grid">
                 <!-- NEW-CARD-ANCHOR: render-blog publish.sh inserts the newest card directly below this line -->
+                <!-- Post: Will Pressure Washing Damage Your Siding? What Richmond Homeowners Should Know -->
+                <div class="news-card" onclick="openPost('post-siding-damage')">
+                    <span class="news-tag">House Washing</span>
+                    <h2>Will Pressure Washing Damage Your Siding? What Richmond Homeowners Should Know</h2>
+                    <p>It can. High-pressure water can dent vinyl, gouge fibre cement, and drive water behind the boards — and Richmond's wet climate makes that trapped moisture a bigger problem. Low-pressure soft washing cleans the same siding without the risk.</p>
+                    <div class="news-meta">
+                        <span>December 22, 2026</span>
+                        <span class="news-meta-dot"></span>
+                        <span>3 min read</span>
+                    </div>
+                    <a class="news-read-more" onclick="event.stopPropagation(); openPost('post-siding-damage')">
+                        Read more
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                </div>
                 <!-- Post: When Should You Clean Your Gutters in Richmond? — December 3, 2026 -->
                 <div class="news-card" onclick="openPost('post-gutters-winter')">
                     <span class="news-tag">Gutters</span>
@@ -394,6 +409,42 @@
 
     <!-- ── POST MODALS ── -->
     <!-- NEW-MODAL-ANCHOR: render-blog publish.sh inserts the newest modal directly below this line -->
+    <!-- Will Pressure Washing Damage Your Siding? What Richmond Homeowners Should Know Post -->
+    <div class="post-overlay" id="post-siding-damage" onclick="closePost(event, 'post-siding-damage')">
+        <div class="post-modal">
+            <button class="post-close" onclick="closePostById('post-siding-damage')">&times;</button>
+            <span class="post-tag">House Washing</span>
+            <h1>Will Pressure Washing Damage Your Siding? What Richmond Homeowners Should Know</h1>
+            <div class="post-meta">December 22, 2026 &nbsp;&middot;&nbsp; 3 min read</div>
+            <div class="post-body">
+                <p>It can, yes. Pressure washing is the wrong tool for most siding — high-pressure water can dent vinyl, gouge fibre cement, and force water behind the boards where you can't see it. In a climate like Richmond's, where the walls are damp for much of the year anyway, trapped moisture is the real danger. Low-pressure soft washing cleans the same siding without the risk.</p>
+                <h2>What Does High Pressure Actually Do to Siding?</h2>
+                <p>Siding is a rain screen, not a waterproof skin. Boards and panels overlap so that water running <em>down</em> the wall sheds off the face. They are not built to resist water driven <em>upward</em> at pressure.</p>
+                <p>A pressure washer aimed at a lap joint can push water behind the siding and into the wall cavity. CertainTeed, a major vinyl siding manufacturer, specifically warns against aiming a power washer upward because water may be driven behind the siding, and doesn't recommend power washing vinyl at all. The concern is moisture getting in, plus damage and discolouration of the surface.</p>
+                <h2>Is Vinyl Different From Fibre Cement?</h2>
+                <p>The risks differ, but the answer is similar.</p>
+                <p><strong>Vinyl</strong> — it's a thin plastic. Too much pressure or too tight a spray pattern can crack, dent, or warp panels, and water gets in at the laps and corners.</p>
+                <p><strong>Fibre cement (Hardie board and similar)</strong> — it's tougher, but not immune. James Hardie advises homeowners to clean with a low-pressure hose, a soft non-metal brush, and water, and lists pressure washers among the things to avoid. Their technical guidance also states that damage from improper cleaning or maintenance may not be covered by the product warranty. If you own Hardie siding, read your own warranty before anyone points a wand at it.</p>
+                <h2>Why Does Richmond Make This Worse?</h2>
+                <p>Richmond receives roughly 1,100mm of rain a year, most of it between October and February, and the city sits at sea level on a flat delta. Walls don't get much chance to dry out — north-facing sections and anything under tree cover stay damp for weeks. Water forced into a wall in December has very little chance of drying out before the next front arrives.</p>
+                <p>Trapped moisture feeds mould and rot behind the siding. That's the kind of damage you find years later, when the cost has multiplied. It's also why green or black growth that keeps returning to the same spot is worth a second look — it can mean moisture is getting behind the siding, not just sitting on it.</p>
+                <h2>What Do We Use Instead?</h2>
+                <p>Soft washing. A cleaning solution is applied at low pressure, left to work on the algae, mildew, and grime, then rinsed. The chemistry does the cleaning, not the force, so nothing gets blasted into a seam. It's the same approach we explain in our <a href="services/house-washing.html">house washing</a> service, and it's why soft washing is the safer default for vinyl, fibre cement, stucco, and painted wood.</p>
+                <p>Pressure still has its place on hard, flat surfaces — concrete driveways and pavers, for example. Our <a href="services/pressure-washing.html">pressure washing</a> work is for those, not for your walls.</p>
+                <h2>What Should You Do Before Hiring Anyone?</h2>
+                <p>Ask what method they'll use on your siding and what pressure they'll run. If the answer is "full power", keep looking. Know what your siding is, and check its warranty. Pricing varies by home size, height, and condition — a free estimate is the simplest way to get a number.</p>
+            </div>
+            <div class="post-cta">Get a free estimate at <a href="contact.html">renderexteriors.ca/contact</a> or call us at <a href="tel:7785128078">(778) 512-8078</a>.</div>
+            <div class="post-related">
+                <h3>Continue Reading</h3>
+                <div class="post-related-links">
+                    <a href="#" onclick="event.preventDefault(); closePostById('post-siding-damage'); openPost('post-softwash')">Softwash vs Pressure Washing: What Richmond Roofs Actually Need</a>
+                    <a href="services/house-washing.html">House Washing — services we offer</a>
+                    <a href="services/pressure-washing.html">Pressure Washing — for concrete and hard surfaces</a>
+                </div>
+            </div>
+        </div>
+    </div>
     <!-- Gutters Winter Post -->
     <div class="post-overlay" id="post-gutters-winter" onclick="closePost(event, 'post-gutters-winter')">
         <div class="post-modal">
