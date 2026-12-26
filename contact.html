@@ -28,7 +28,8 @@
         /* Same look as ".contact_page h2" in style-v4.css */
         .contact_page h1 { font-size: 32px; color: #333; margin-bottom: 15px; position: relative; padding-bottom: 15px; }
         .contact_page h1::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 120px; height: 4px; background-color: #4a8a7a; }
-        @media screen and (max-width: 768px) { .contact_page h1 { font-size: 28px; } }
+        .contact_page .contact-lead { font-size: 18px; font-weight: bold; color: #44403C; margin: 24px 0 30px; line-height: 1.6; }
+        @media screen and (max-width: 768px) { .contact_page h1 { font-size: 28px; } .contact_page .contact-lead { font-size: 16px; } }
     </style>
 </head>
 
@@ -91,7 +92,7 @@
     <div class="center">
         <div class="contact_page">
             <h1>Contact Us Today For a Free Quote!</h1>
-            <h4>Feel free to give us a call at <a href="tel:7785128078" style="color:inherit; text-decoration:none;">(778) 512-8078</a> or fill in the form below for an estimate today.</h4>
+            <p class="contact-lead">Feel free to give us a call at <a href="tel:7785128078" style="color:inherit; text-decoration:none;">(778) 512-8078</a> or fill in the form below for an estimate today.</p>
             <form id="form">
                 <input type="hidden" name="services" id="selected-services-input">
 
