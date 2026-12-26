@@ -155,6 +155,7 @@ function sendeMail(){
 
     const form = stage1.closest('form');
     const submitBtn = document.getElementById('submit-btn');
+    const submitLabel = submitBtn.textContent;
 
     submitBtn.addEventListener('click', function () {
         const nameInput = form.querySelector('[name="name"]');
@@ -200,7 +201,7 @@ function sendeMail(){
                 stage2Error.textContent = 'Something went wrong. Please call us at (778) 512-8078.';
             })
             .finally(function () {
-                submitBtn.textContent = 'Get My Free Quote';
+                submitBtn.textContent = submitLabel;
                 submitBtn.disabled = false;
             });
     });

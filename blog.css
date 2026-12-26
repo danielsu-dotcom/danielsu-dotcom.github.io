@@ -1,0 +1,121 @@
+/* Standalone blog posts (blog/ and zh/blog/). Built by tools/blog.py. */
+.article-section {
+    background: #f5f0e8;
+    padding: 48px 16px 72px;
+}
+.article {
+    box-sizing: border-box;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 48px 44px;
+    background: #fff;
+    border: 1px solid #e0d9cf;
+    border-radius: 10px;
+}
+.article-back {
+    display: block;
+    width: fit-content;
+    margin-bottom: 24px;
+    color: #2f6d5c;
+    font-size: 14px;
+    font-weight: bold;
+}
+.article .post-tag {
+    display: inline-block;
+    background: #2f6d5c;
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+}
+.article h1 {
+    font-size: 34px;
+    font-weight: bold;
+    color: #1a1a1a;
+    line-height: 1.35;
+    margin: 0 0 12px;
+}
+.article .post-meta {
+    font-size: 13px;
+    color: #6b6b6b;
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e8e0d4;
+}
+.article .post-body {
+    font-size: 17px;
+    color: #2c2c2c;
+    line-height: 1.75;
+}
+.article .post-body h2 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin: 32px 0 10px;
+}
+.article .post-body p {
+    margin: 0 0 16px;
+}
+.article .post-body strong {
+    color: #1a1a1a;
+}
+.article .post-body a {
+    color: #2f6d5c;
+    text-decoration: underline;
+}
+.post-cta {
+    margin-top: 32px;
+    padding: 20px 24px;
+    background: #f0ece4;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #1a1a1a;
+}
+.post-cta a {
+    color: #2f6d5c;
+    font-weight: bold;
+}
+
+/* Related posts section inside modal */
+.post-related {
+    margin-top: 32px;
+    padding-top: 28px;
+    border-top: 1px solid #e8e0d4;
+}
+.post-related h2 {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #6b6b6b;
+    margin: 0 0 16px;
+}
+.post-related-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.post-related-links a {
+    display: inline-block;
+    width: fit-content;
+    color: #1a1a1a;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    padding-bottom: 2px;
+    border-bottom: 1px solid transparent;
+    transition: color 0.15s, border-color 0.15s;
+}
+.post-related-links a:hover {
+    color: #2f6d5c;
+    border-bottom-color: #2f6d5c;
+}
+@media (max-width: 720px) {
+    .article-section { padding: 0 0 40px; }
+    .article { padding: 28px 20px 32px; border-width: 0 0 1px; border-radius: 0; }
+    .article h1 { font-size: 27px; }
+}
