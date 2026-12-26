@@ -94,6 +94,25 @@ function sendeMail(){
     const stage2Error = document.getElementById('stage2-error');
     const servicesInput = document.getElementById('selected-services-input');
     const addressInput = document.getElementById('address-input');
+    const text = document.documentElement.lang.startsWith('zh') ? {
+        needBoth: '请至少选择一项服务，并填写房屋地址。',
+        needService: '请至少选择一项服务。',
+        needAddress: '请填写房屋地址。',
+        needName: '请填写您的姓名。',
+        needPhone: '请填写您的电话号码。',
+        sending: '正在发送...',
+        thanks: '谢谢！我们会尽快与您联系。',
+        failed: '发送失败，请直接致电 (778) 512-8078。'
+    } : {
+        needBoth: 'Please select at least one service and enter your property address.',
+        needService: 'Please select at least one service.',
+        needAddress: 'Please enter your property address.',
+        needName: 'Please enter your name.',
+        needPhone: 'Please enter your phone number.',
+        sending: 'Sending...',
+        thanks: "Thank you! We'll be in touch soon.",
+        failed: 'Something went wrong. Please call us at (778) 512-8078.'
+    };
 
     function updateServicesInput() {
         const selected = Array.from(document.querySelectorAll('.service-card.active'))
@@ -132,15 +151,15 @@ function sendeMail(){
         const address = addressInput ? addressInput.value.trim() : '';
 
         if (selected.length === 0 && !address) {
-            stage1Error.textContent = 'Please select at least one service and enter your property address.';
+            stage1Error.textContent = text.needBoth;
             return;
         }
         if (selected.length === 0) {
-            stage1Error.textContent = 'Please select at least one service.';
+            stage1Error.textContent = text.needService;
             return;
         }
         if (!address) {
-            stage1Error.textContent = 'Please enter your property address.';
+            stage1Error.textContent = text.needAddress;
             return;
         }
 
@@ -162,16 +181,16 @@ function sendeMail(){
         const phoneInput = form.querySelector('[name="phone"]');
 
         if (!nameInput.value.trim()) {
-            stage2Error.textContent = 'Please enter your name.';
+            stage2Error.textContent = text.needName;
             return;
         }
         if (!phoneInput.value.trim()) {
-            stage2Error.textContent = 'Please enter your phone number.';
+            stage2Error.textContent = text.needPhone;
             return;
         }
 
         stage2Error.textContent = '';
-        submitBtn.textContent = 'Sending...';
+        submitBtn.textContent = text.sending;
         submitBtn.disabled = true;
 
         var services = servicesInput.value;
@@ -186,9 +205,11 @@ function sendeMail(){
             message: message
         };
 
-        emailjs.send('service_ru22am2', 'template_bf6e6uk', params)
+        // Inside the chain, so a blocked or missing EmailJS script shows the error too.
+        Promise.resolve()
+            .then(function () { return emailjs.send('service_ru22am2', 'template_bf6e6uk', params); })
             .then(function () {
-                alert("Thank you! We'll be in touch soon.");
+                alert(text.thanks);
                 form.reset();
                 document.querySelectorAll('.service-card').forEach(function (c) {
                     c.classList.remove('active');
@@ -198,7 +219,7 @@ function sendeMail(){
             })
             .catch(function (error) {
                 console.error('EmailJS error:', error);
-                stage2Error.textContent = 'Something went wrong. Please call us at (778) 512-8078.';
+                stage2Error.textContent = text.failed;
             })
             .finally(function () {
                 submitBtn.textContent = submitLabel;

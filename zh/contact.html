@@ -28,6 +28,8 @@
         /* Same look as ".contact_page h2" in style-v4.css */
         .contact_page h1 { font-size: 32px; color: #333; margin-bottom: 15px; position: relative; padding-bottom: 15px; }
         .contact_page h1::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 120px; height: 4px; background-color: #4a8a7a; }
+        /* Keep padding inside the box so the form fits phones; 16px stops iOS zooming in */
+        .form-page input, .form-page textarea { box-sizing: border-box; font-size: 16px !important; }
         .contact_page .contact-lead { font-size: 18px; font-weight: bold; color: #44403C; margin: 24px 0 30px; line-height: 1.6; }
         @media screen and (max-width: 768px) { .contact_page h1 { font-size: 28px; } .contact_page .contact-lead { font-size: 16px; } }
     </style>
@@ -165,7 +167,7 @@
         </div>
 
     </footer>
-    <script src="../app.js?v=7"></script>
+    <script src="../app.js?v=8"></script>
 </body>
 
 </html>

@@ -168,7 +168,7 @@ def render(post, summary, lang, has_twin):
     </main>
 
     {footer}
-    <script src="{up}app.js?v=7"></script>
+    <script src="{up}app.js?v=8"></script>
 </body>
 </html>
 """
